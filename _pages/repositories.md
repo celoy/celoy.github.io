@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Research code, mostly from the <a href="https://github.com/C0PEP0D">C0PEP0D</a> project.
+description: Research code, mostly from the C0PEP0D project.
 nav: true
 nav_order: 2
 ---

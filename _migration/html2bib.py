@@ -36,6 +36,8 @@ EXPECTED_ENTRIES = 62
 # Steer'n roll: accepted in J. R. Soc. Interface (embargoed); when online add
 #   volume = {23}, pages = {20260521}, doi = {10.1098/rsif.2026.0521} (CHECK: Chris's
 #   pasted DOI read "rsif.2026.052", probably truncated) and drop the note.
+# PhD thesis: metadata read from the title page of These_Eloy.pdf (defended 24 Jan 2000;
+#   advisors S. Le Dizès and P. Le Gal).
 EXTRA_BIB = """\
 @article{eloy2026soft,
   title       = {Soft mobility theory},
@@ -56,6 +58,16 @@ EXTRA_BIB = """\
   year        = {2026},
   note        = {Accepted},
   arxiv       = {2601.20421},
+  bibtex_show = {true}
+}
+
+@phdthesis{eloy2000instabilite,
+  abbr        = {PhD},
+  title       = {Instabilité multipolaire de tourbillons},
+  author      = {Eloy, C.},
+  school      = {Université de la Méditerranée Aix-Marseille II},
+  year        = {2000},
+  pdf         = {These_Eloy.pdf},
   bibtex_show = {true}
 }
 """
@@ -273,6 +285,7 @@ def brace_title(title: str) -> str:
 # Years are deliberately NOT changed: the old site gives the issue year.
 CORRECTIONS: dict[str, dict[str, str]] = {
     "eloy2024hydrodynamics": {"volume": "233"},
+    "safaie2020turning": {"pdf": "PNAS2020.pdf"},  # file existed but was never linked
     "eloy2011optimisation": {"pages": "568--576"},
     "eloy2008aeroelastic": {"pages": "97--106"},
     "gurnis1996free": {
