@@ -1,0 +1,17 @@
+---
+version: 1
+overrides:
+  _layouts/about.liquid:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _layouts/about.liquid
+    upstream_sha256: 2c28eb83b71fe65f252202c11f0b4a19a9b6f1faccdc870b4f91c4ea51d0c6f1
+    local_sha256: dab99ebfc7956aa192b709c35143dfeb424400e411bb0c0fa7095acbc13d7a19
+    acknowledged_at: '2026-11-30'
+  _sass/_themes.scss:
+    owner: al_folio_core
+    gem_version: 1.0.15
+    upstream_path: _sass/_themes.scss
+    upstream_sha256: b581e43dcfbf21c14f388e2b585474c886fad62f6b5a0444f7832e7f69745f1f
+    local_sha256: 524bce8a879cee4bb11863a207f364c3cb2e405e8c722e0176d6ac22ae688732
+    acknowledged_at: '2026-11-30'
