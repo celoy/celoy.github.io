@@ -33,6 +33,9 @@ EXPECTED_ENTRIES = 62
 
 # Papers newer than the old homepage, added on Chris's request (2026-11-30).
 # Metadata checked with Crossref and OpenAlex; complete volume/pages when published.
+# Steer'n roll: accepted in J. R. Soc. Interface (embargoed); when online add
+#   volume = {23}, pages = {20260521}, doi = {10.1098/rsif.2026.0521} (CHECK: Chris's
+#   pasted DOI read "rsif.2026.052", probably truncated) and drop the note.
 EXTRA_BIB = """\
 @article{eloy2026soft,
   title       = {Soft mobility theory},
@@ -41,15 +44,17 @@ EXTRA_BIB = """\
   journal     = {Phys. Rev. Fluids},
   year        = {2026},
   doi         = {10.1103/3vh8-bf92},
+  selected    = {true},
   bibtex_show = {true}
 }
 
 @article{redaelli2026steer,
   title       = {Steer'n roll: a stereoscopic flow-sensing strategy for planktonic prey detection and capture},
   author      = {Redaelli, T. and Kanso, E. and Eloy, C.},
-  abbr        = {arXiv},
-  journal     = {arXiv preprint},
+  abbr        = {Interface},
+  journal     = {J. R. Soc. Interface},
   year        = {2026},
+  note        = {Accepted},
   arxiv       = {2601.20421},
   bibtex_show = {true}
 }
@@ -275,6 +280,8 @@ CORRECTIONS: dict[str, dict[str, str]] = {
         "Implication for subduction-zone observables"
     },
 }
+# Shown in the "selected publications" block of the about page (Chris, 2026-11-30).
+SELECTED = {"eloy2025flow", "monthiller2022surfing", "loisy2022searching"}
 VENUE_FIX = {"C. R. Mecanique": "C. R. Mécanique"}
 
 # Venue badges (al-folio `abbr`), mostly Chris's own PDF file-name prefixes.
@@ -330,6 +337,7 @@ def to_bibtex(e: Entry) -> str:
         ("doi", e.doi),
         ("pdf", e.pdf),
         ("arxiv", e.arxiv),
+        ("selected", "true" if e.key in SELECTED else ""),
         ("bibtex_show", "true"),
     ]
     width = max(len(k) for k, v in fields if v)

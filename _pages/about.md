@@ -13,7 +13,7 @@ profile:
     <p>49 rue Joliot-Curie</p>
     <p>13013 Marseille, France</p>
 
-selected_papers: false # includes a list of papers marked as "selected={true}"; decide in Phase 3
+selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 
 announcements:
