@@ -1,0 +1,12 @@
+# OPTIONAL. Upload as ".htaccess" in ~eloy/ (rename from htaccess.txt) only if you want
+# every old URL (including assets/pdf/*.pdf) to redirect permanently to the same path on
+# celoy.github.io. File names are identical on the new site, so old PDF links keep working.
+#
+# Test right after uploading: open https://www.irphe.fr/~eloy/ and
+# https://www.irphe.fr/~eloy/assets/pdf/JFM2025.pdf.
+# If you get "500 Internal Server Error", the server does not allow this file: delete it,
+# and index.html alone will still redirect the home page.
+#
+# The server's own path is /~eloy/ (checked 2026-11-30: Apache, https).
+
+RedirectMatch 301 ^/~eloy/(.*)$ https://celoy.github.io/$1
