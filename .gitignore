@@ -19,3 +19,7 @@ vendor
 # Python bytecode from bin/ helper scripts
 __pycache__/
 *.pyc
+
+# local working notes and migration scratch
+CLAUDE.md
+_migration/.venv/
