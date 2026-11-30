@@ -36,4 +36,5 @@ bundle exec jekyll serve      # http://localhost:4000
 ## Licence
 
 Theme code: MIT licence (see `LICENSE`, © al-folio contributors).
-Content (text, photo, PDFs): © Christophe Eloy, all rights reserved.
+Content (text, PDFs): © Christophe Eloy, all rights reserved.
+Profile photo (`assets/img/ChEloy.jpg`): © Laurent Duchemin (PMMH, ESPCI).
