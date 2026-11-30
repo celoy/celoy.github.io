@@ -23,3 +23,4 @@ __pycache__/
 # local working notes and migration scratch
 CLAUDE.md
 _migration/.venv/
+_migration/crossref_cache/

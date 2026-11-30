@@ -1,0 +1,10 @@
+{%- comment -%}
+  Site hook (documented in docs/CUSTOMIZE.md): append volume and pages to the venue line,
+  in the style of the old homepage: "J. Fluid Mech., 691, 583–593, 2012" (volume in bold).
+{%- endcomment -%}
+{%- if entry.volume -%}
+  {%- capture entrytype -%}{{ entrytype }}, <b>{{ entry.volume }}</b>{%- endcapture -%}
+{%- endif -%}
+{%- if entry.pages -%}
+  {%- capture entrytype -%}{{ entrytype }}, {{ entry.pages | replace: '--', '–' }}{%- endcapture -%}
+{%- endif -%}
