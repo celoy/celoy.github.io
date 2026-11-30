@@ -37,6 +37,7 @@ EXTRA_BIB = """\
 @article{eloy2026soft,
   title       = {Soft mobility theory},
   author      = {Eloy, C.},
+  abbr        = {PRF},
   journal     = {Phys. Rev. Fluids},
   year        = {2026},
   doi         = {10.1103/3vh8-bf92},
@@ -46,6 +47,7 @@ EXTRA_BIB = """\
 @article{redaelli2026steer,
   title       = {Steer'n roll: a stereoscopic flow-sensing strategy for planktonic prey detection and capture},
   author      = {Redaelli, T. and Kanso, E. and Eloy, C.},
+  abbr        = {arXiv},
   journal     = {arXiv preprint},
   year        = {2026},
   arxiv       = {2601.20421},
@@ -262,9 +264,62 @@ def brace_title(title: str) -> str:
     return title
 
 
+# Corrections approved by Chris on 2026-11-30 (Crossref and OpenAlex agree on each).
+# Years are deliberately NOT changed: the old site gives the issue year.
+CORRECTIONS: dict[str, dict[str, str]] = {
+    "eloy2024hydrodynamics": {"volume": "233"},
+    "eloy2011optimisation": {"pages": "568--576"},
+    "eloy2008aeroelastic": {"pages": "97--106"},
+    "gurnis1996free": {
+        "title": "Free-surface formulation of mantle convection--II. "
+        "Implication for subduction-zone observables"
+    },
+}
+VENUE_FIX = {"C. R. Mecanique": "C. R. Mécanique"}
+
+# Venue badges (al-folio `abbr`), mostly Chris's own PDF file-name prefixes.
+ABBR = {
+    "J. Fluid Mech.": "JFM",
+    "J. Fluids Struct.": "JFS",
+    "Phys. Rev. Lett.": "PRL",
+    "Phys. Fluids": "PF",
+    "Phys. Rev. E": "PRE",
+    "Phys. Rev. Fluids": "PRF",
+    "Phys. Rev. Res.": "PRR",
+    "Proc. Nat. Acad. Sci.": "PNAS",
+    "Nat. Commun.": "Nat. Commun.",
+    "J. Exp. Biol.": "JEB",
+    "Eur. Phys. J. E": "EPJE",
+    "Eur. Phys. J. Spec. Top.": "EPJ ST",
+    "Europhys. Lett.": "EPL",
+    "Soft Matter": "Soft Matter",
+    "J. R. Soc. Interface": "Interface",
+    "Proc. R. Soc. A.": "PRSA",
+    "Phil. Trans. R. Soc. A.": "PTRSA",
+    "New Phytol.": "New Phytol.",
+    "Bioinspir. Biomim.": "B&B",
+    "Nucl. Eng. Des.": "NED",
+    "J. Vis.": "J. Vis.",
+    "Int. J. Nonlinear Mech.": "IJNLM",
+    "Exp. Mech.": "Exp. Mech.",
+    "C. R. Mécanique": "CR Méca",
+    "Mec. Ind.": "Méc. Ind.",
+    "J. Phys. I France": "J. Phys. I",
+    "Geophys. J. Int.": "GJI",
+    "Seventeenth European Workshop on Reinforcement Learning": "EWRL",
+}
+
+
+def apply_corrections(e: Entry) -> None:
+    e.venue = VENUE_FIX.get(e.venue, e.venue)
+    for name, value in CORRECTIONS.get(e.key, {}).items():
+        setattr(e, name, value)
+
+
 def to_bibtex(e: Entry) -> str:
     kind = "article" if e.is_journal else "inproceedings"
     fields: list[tuple[str, str]] = [
+        ("abbr", ABBR.get(e.venue, "")),
         ("title", brace_title(e.title)),
         ("author", " and ".join(f"{last}, {ini}" for last, ini in e.authors)),
         ("journal" if e.is_journal else "booktitle", e.venue),
@@ -406,6 +461,10 @@ def main() -> int:
         for e in entries:
             if e.doi:
                 check_crossref(e)
+    for e in entries:
+        apply_corrections(e)
+    missing_abbr = sorted({e.venue for e in entries if e.venue not in ABBR})
+    assert not missing_abbr, f"no abbr for {missing_abbr}"
 
     if not args.dry_run:
         header = (
