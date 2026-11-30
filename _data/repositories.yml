@@ -1,14 +1,13 @@
 github_users:
-  - torvalds
-  - alshedivat
+  - celoy
 
 repo_description_lines_max: 2
 
 github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+  - C0PEP0D/otto
+  - C0PEP0D/RLfl0w
+  - C0PEP0D/sheld0n
+  - C0PEP0D/SoftMobility
+  - C0PEP0D/steer-n_roll
+  - celoy/MechaTree
+  - celoy/bibliometry
