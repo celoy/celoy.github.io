@@ -30,7 +30,7 @@ SKIP = re.compile(
 # Links that are known not to resolve yet, with the reason.
 KNOWN_PENDING: dict[str, str] = {
     "https://openreview.net/pdf?id=9JAajeK84e": "OpenReview serves a bot challenge to scripts;"
-    " check by hand in a browser",
+    " checked by hand by Chris (2026-11-30)",
 }
 
 

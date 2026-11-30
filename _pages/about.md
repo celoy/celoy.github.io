@@ -25,4 +25,6 @@ latest_posts:
   enabled: false
 ---
 
-My research addresses various fundamental problems of fluid and solid mechanics, including fluid–structure interactions, hydrodynamic instabilities, animal locomotion, aeroelasticity, rotating flows, and plant biomechanics. It generally involves a combination of analytical modeling, experiments, and numerical work.
+I am a physicist working in fluid mechanics at Centrale Méditerranée, where I teach, and at the IRPHE laboratory in Marseille, where I do my research.
+
+I study how bodies interact with the flows around them: how fish and microorganisms swim, how flags and plates flutter, how plants grow and resist wind, and how plankton and other organisms sense flows and navigate. My work combines mathematical modelling, experiments, numerical simulations, and reinforcement learning.
