@@ -31,6 +31,28 @@ OUT_BIB = REPO / "_bibliography" / "papers.bib"
 CACHE = Path(__file__).resolve().parent / "crossref_cache"
 EXPECTED_ENTRIES = 62
 
+# Papers newer than the old homepage, added on Chris's request (2026-11-30).
+# Metadata checked with Crossref and OpenAlex; complete volume/pages when published.
+EXTRA_BIB = """\
+@article{eloy2026soft,
+  title       = {Soft mobility theory},
+  author      = {Eloy, C.},
+  journal     = {Phys. Rev. Fluids},
+  year        = {2026},
+  doi         = {10.1103/3vh8-bf92},
+  bibtex_show = {true}
+}
+
+@article{redaelli2026steer,
+  title       = {Steer'n roll: a stereoscopic flow-sensing strategy for planktonic prey detection and capture},
+  author      = {Redaelli, T. and Kanso, E. and Eloy, C.},
+  journal     = {arXiv preprint},
+  year        = {2026},
+  arxiv       = {2601.20421},
+  bibtex_show = {true}
+}
+"""
+
 STOPWORDS = {"a", "an", "the", "on", "of", "from", "to", "in"}
 # Words kept capitalised in titles (braced in BibTeX so styles cannot lowercase them).
 PROPER_NOUNS = [
@@ -392,7 +414,8 @@ def main() -> int:
             "% Hand edits are fine from now on; the script is a one-off migration tool.\n\n"
         )
         OUT_BIB.write_text(
-            header + "\n".join(to_bibtex(e) for e in entries), encoding="utf-8"
+            header + EXTRA_BIB + "\n" + "\n".join(to_bibtex(e) for e in entries),
+            encoding="utf-8",
         )
         print(f"wrote {OUT_BIB.relative_to(REPO)}")
     report(entries, collisions)

@@ -6,7 +6,7 @@ subtitle: <a href="https://www.centrale-mediterranee.fr">Centrale Méditerranée
 
 profile:
   align: right
-  image: # no photo yet; set to a file name in assets/img/
+  image: ChEloy.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>IRPHE – UMR 7342</p>
