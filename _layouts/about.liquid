@@ -69,7 +69,17 @@ layout: default
       <div class="social">
         {%- comment -%} site override: pipe through al_email_protect_html so protect_email also covers the socials email link {%- endcomment -%}
         {%- capture contact_icons -%}{% social_links %}{%- endcapture -%}
-        <div class="contact-icons">{{ contact_icons | al_email_protect_html }}</div>
+        {%- comment -%} site override: readable tooltips (jekyll-socials derives them from the data keys) {%- endcomment -%}
+        {%- assign contact_icons = contact_icons
+          | replace: "title='Scholar userid'", "title='Google Scholar'"
+          | replace: "title='Orcid id'", "title='ORCID'"
+          | replace: "title='Arxiv id'", "title='arXiv'"
+          | replace: "title='Github username'", "title='GitHub'"
+          | replace: " title='Email'", ""
+          | al_email_protect_html
+          | replace: 'class="al-email-protect "', 'class="al-email-protect" title="Email (click to copy)"'
+        -%}
+        <div class="contact-icons">{{ contact_icons }}</div>
 
         <div class="contact-note">{{ site.contact_note }}</div>
       </div>
