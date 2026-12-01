@@ -46,6 +46,7 @@ EXTRA_BIB = """\
   journal     = {Phys. Rev. Fluids},
   year        = {2026},
   doi         = {10.1103/3vh8-bf92},
+  pdf         = {PRF2026.pdf},
   selected    = {true},
   bibtex_show = {true}
 }
@@ -58,6 +59,7 @@ EXTRA_BIB = """\
   year        = {2026},
   note        = {Accepted},
   arxiv       = {2601.20421},
+  pdf         = {Interface2026.pdf},
   bibtex_show = {true}
 }
 
