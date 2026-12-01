@@ -27,4 +27,6 @@ latest_posts:
 
 I am a physicist working in fluid mechanics at Centrale Méditerranée, where I teach, and at the IRPHE laboratory in Marseille, where I do my research.
 
-I study how bodies interact with the flows around them: how fish and microorganisms swim, how flags and plates flutter, how plants grow and resist wind, and how plankton and other organisms sense flows and navigate. My work combines mathematical modelling, experiments, numerical simulations, and reinforcement learning.
+I study how bodies interact with the flows around them, and how living organisms sense and use these flows. Topics include the swimming of fish and microorganisms, the flutter of flags and flexible plates, flow-induced vibrations, the posture, tropisms and growth of plants, the shape of trees under wind and light, flow sensing and navigation of plankton in turbulence, the collective motion of fish schools and other animal groups, and, earlier, vortex instabilities and rotating flows. I also collaborate with biologists and neuroscientists, for instance on the tradeoff between exploration and exploitation in rodent behavior. My work combines mathematical modelling, experiments, numerical simulations, and reinforcement learning.
+
+I welcome applications for internships, PhD theses and postdocs on these topics. Please contact me <a href="#" class="al-email-protect" data-eu="celoy" data-ed="centrale-med.fr" title="click to copy my email address">by email</a> with a CV and a few lines about your interests.
