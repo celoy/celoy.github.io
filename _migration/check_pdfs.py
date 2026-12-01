@@ -17,7 +17,7 @@ BIB = REPO / "_bibliography" / "papers.bib"
 PDF_DIR = REPO / "assets" / "pdf"
 
 # Files kept on purpose although no bib entry links them (path relative to assets/pdf/).
-KEEP: set[str] = set()
+KEEP: set[str] = {"CV_Eloy.pdf"}  # built by _cv/ (cv.yml), linked from socials and the about page
 
 
 def linked_pdfs(bib_text: str) -> set[str]:

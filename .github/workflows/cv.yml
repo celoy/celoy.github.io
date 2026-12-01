@@ -1,0 +1,65 @@
+name: Build CV
+
+# Rebuilds assets/pdf/CV_Eloy.pdf whenever the CV sources or the bibliography change,
+# then starts deploy.yml (a push made with GITHUB_TOKEN does not trigger it by itself).
+on:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "_cv/**"
+      - "_bibliography/papers.bib"
+  workflow_dispatch:
+
+permissions:
+  contents: write # commit the PDF
+  actions: write # start the deploy workflow
+
+concurrency:
+  group: build-cv
+  cancel-in-progress: true
+
+jobs:
+  build-cv:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Install TeX Live (Debian packages)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            latexmk texlive-latex-base texlive-latex-recommended \
+            texlive-latex-extra texlive-plain-generic tex-gyre
+
+      - name: Build the CV
+        working-directory: _cv
+        run: |
+          # date the CV with the last commit and make the PDF reproducible
+          export SOURCE_DATE_EPOCH=$(git log -1 --format=%ct) FORCE_SOURCE_DATE=1
+          latexmk
+          cp cv.pdf ../assets/pdf/CV_Eloy.pdf
+
+      - name: Upload the PDF as a workflow artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: CV_Eloy
+          path: assets/pdf/CV_Eloy.pdf
+
+      - name: Commit the PDF and redeploy
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/pdf/CV_Eloy.pdf
+          if git diff --cached --quiet; then
+            echo "CV unchanged, nothing to commit."
+            exit 0
+          fi
+          git commit -m "chore: rebuild CV"
+          git pull --rebase
+          git push
+          gh workflow run deploy.yml --ref "$GITHUB_REF_NAME"

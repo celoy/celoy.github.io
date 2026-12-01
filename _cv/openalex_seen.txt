@@ -1,0 +1,136 @@
+# OpenAlex works already reviewed for the CV (one ID per line, then a comment).
+# Works listed here are never reported again by openalex_watch.py.
+# Baseline of 2026-12-01: every work OpenAlex attributed to A5066437409 on that day
+# (those not in papers.bib were left out deliberately: HAL/APS abstracts, proceedings,
+# book chapters, preprints, datasets...). Remove a line to have a work reported again.
+W7162285152  # 2026 article: Soft mobility theory
+W7224783317  # 2026 supplementary-materials: Supplementary material from "Steer'n roll: a stereoscopic flow-sensing strategy
+W7224817146  # 2026 supplementary-materials: Supplementary Information from Steer'n roll: a stereoscopic flow-sensing strateg
+W7213501304  # 2026 software: Steer'n Roll: A Stereoscopic Flow-Sensing Strategy for Planktonic Prey Detection
+W7223723946  # 2026 software: SoftMobility: a JAX library for the mobility of soft bodies in Stokes flows
+W7223074952  # 2026 conference-abstract: Modelling the auxin asymmetry in gravistimulated plant stems - revisiting the Ch
+W7126033463  # 2026 preprint: Steer'n Roll: A Stereoscopic Flow-Sensing Strategy for Planktonic Prey Detection
+W4416231099  # 2025 article: Plankton active response to turbulence enables efficient transport
+W4415622519  # 2025 erratum: Publisher Correction: A critical assessment of reinforcement learning methods fo
+W4414773974  # 2025 article: A critical assessment of reinforcement learning methods for microswimmer navigat
+W4409710894  # 2025 article: Flow associated with Lighthill’s elongated-body theory
+W4406412213  # 2025 article: Visual collective behaviors on spherical robots
+W7104312084  # 2024 conference-paper: Applying Reinforcement Learning to Navigation In Partially Observable Flows
+W4400882945  # 2024 article: Hydrodynamics of flow sensing in plankton
+W4399261462  # 2024 preprint: Complementary contributions of dorsal and ventral striatum to cost-benefit vigor
+W4393932764  # 2024 article: Modeling collective behaviors from optic flow and retinal cues
+W4387608142  # 2023 article: Hydrodynamic force on a small squirmer moving with a time-dependent velocity at
+W4387982647  # 2023 article: Sensory perception of copepods
+W4323047990  # 2023 article: Growth anisotropy of the extracellular matrix shapes a developing organ
+W4307194119  # 2022 article: Divergence instability in an air-conveying soft tube: Analysis of static zig-zag
+W4303857488  # 2022 preprint: Drag Coefficient Estimation in Fsi for Pwr Fuel Assembly Bowing
+W4291207803  # 2022 article: Surfing on Turbulence: A Strategy for Planktonic Navigation
+W4283257354  # 2022 conference-paper: Structural dynamics of flexible rotor blades to study aeroelastic phenomena
+W4283016912  # 2022 software-paper: OTTO: A Python package to simulate, solve and visualize the source-tracking POMD
+W3209234248  # 2022 article: Seismic response of cylinder assemblies in axial flow
+W4226211339  # 2022 article: Searching for a source without gradients: how good is infotaxis and how to beat
+W4393764229  # 2022 dataset: Dataset for "Searching for a source without gradients: how good is infotaxis and
+W4200287344  # 2022 review: The shaping of plant axes and crowns through tropisms and elasticity: an example
+W4394487120  # 2022 supplementary-materials: Supplementary Material from Searching for a source without gradients: how good i
+W3145449524  # 2021 article: Zonal flow in a resonant precessing cylinder
+W3214046302  # 2021 preprint: How memory architecture affects learning in a simple POMDP: the two-hypothesis t
+W3155230021  # 2021 article: Rebound and scattering of motile Chlamydomonas algae in confined chambers
+W3027597272  # 2020 article: Turning the body into a clock: Accurate timing is facilitated by simple stereoty
+W2954740587  # 2019 article: Experimental study of fluid structure interaction on fuel assemblies on the ICAR
+W2934196404  # 2019 article: A strongly-coupled model for flexible rotors
+W2996687210  # 2019 conference-paper: Potential Flow Model for Seismic Excitation of PWR Assemblies Under Axial Flow
+W4290021107  # 2018 conference-abstract: Wind acclimation (thigmomorphogenesis) and wind hazards as major drivers of the
+W2883656221  # 2018 article: Multi-mode responses, rivulet dynamics, flow structures and mechanism of rain-wi
+W4289764668  # 2018 conference-paper: A coupled model for flexible rotors
+W2915447327  # 2018 conference-paper: How wind and sun shape trees into fractals
+W4296044988  # 2018 conference-paper: Modélisation des rotors flexibles
+W2799186619  # 2018 article: Model of Collective Fish Behavior with Hydrodynamic Interactions
+W2782178324  # 2018 article: Tree crowns grow into self-similar shapes controlled by gravity and light sensin
+W2784990651  # 2018 article: L'intelligence mathématique des arbres
+W4299386848  # 2018 other: Pourquoi les arbres ont-ils cette forme ?
+W2765523714  # 2017 article: Extension of Lighthill’s slender-body theory to moderate aspect ratios
+W2763592425  # 2017 article: Wind loads and competition for light sculpt trees into self-similar structures
+W2765122773  # 2017 conference-paper: Confinement Effects on Added Mass of Cylindrical Structures in a Potential Flow
+W4255619295  # 2017 paratext: BACK MATTER
+W4256470671  # 2017 paratext: FRONT MATTER
+W2780962374  # 2017 article: Comment la lumière et le vent modèlent les arbres
+W2544327535  # 2016 article: Stability of momentumless wakes
+W2284011298  # 2016 article: Triadic instability of a non-resonant precessing fluid cylinder
+W2238945325  # 2016 article: Thrust generation by a heaving flexible foil: Resonance, nonlinearities, and opt
+W2275153894  # 2015 conference-abstract: Reconfiguration of tree architecture under the effect of wind, competition for l
+W2610594776  # 2015 conference-paper: Instability of a wake produced by a self-propelled body
+W2015168233  # 2015 article: Collective motion with anticipation: Flocking, spinning, and swarming
+W2600324939  # 2014 conference-abstract: Thrust generated by a flapping flexible plate
+W2129200767  # 2014 article: Drag reduction, from bending to pruning
+W2734615757  # 2014 conference-paper: Skin-friction formula for a rectangular plate in swimming-like motion
+W2318396727  # 2014 article: Skin friction on a flapping plate in uniform flow
+W2157067285  # 2014 article: Vortex patterns generated by a heaving flexible plate
+W2079190276  # 2014 article: Experimental study of the response of a flexible plate to a harmonic forcing in
+W2029219968  # 2014 article: Non-linear effects on the resonant frequencies of a cantilevered plate
+W2778046276  # 2013 conference-paper: Dynamique d'une plaque flexible en oscillation forçée
+W2091158596  # 2013 article: Flow-Induced Draping
+W2125960025  # 2013 article: Shape of optimal active flagella
+W2009764476  # 2013 article: Skin friction on a moving wall and its implications for swimming animals
+W2024934802  # 2013 article: On the best design for undulatory swimming
+W2081477977  # 2013 conference-paper: Skin friction enhancement in a model problem of undulatory swimming
+W2597618530  # 2012 conference-abstract: Dynamics of a heaving flexible foil in a uniform flow
+W2753781804  # 2012 conference-abstract: Optimal pumping kinematics of a cilium
+W2601340236  # 2012 conference-paper: Model of skin friction enhancement in undulatory swimming
+W2045513065  # 2012 article: Kinematics of the Most Efficient Cilium
+W2902688547  # 2012 conference-paper: The influence of channel walls on flag flutter
+W2111591789  # 2012 article: Optimal Strouhal number for swimming animals
+W2031631380  # 2011 article: Leonardo’s Rule, Self-Similarity, and Wind-Induced Stresses in Trees
+W1973793418  # 2011 article: The origin of hysteresis in the flag instability
+W3043996526  # 2011 conference-abstract: Leonardo's branching rule in trees: How self-similar structures resist wind
+W75473710  # 2011 book-chapter: Flapping Plate(s)
+W2317272270  # 2011 article: Precessional instability of a fluid cylinder
+W2050558105  # 2010 article: Optimisation of two-dimensional undulatory swimming at high Reynolds number
+W2151233295  # 2010 article: Flutter of an elastic plate in a channel flow: Confinement and finite-size effec
+W78503290  # 2010 conference-abstract: Why fishes have a fish shape
+W2059158826  # 2010 article: The Clapping Book: Wind-Driven Oscillations in a Stack of Elastic Sheets
+W2058237787  # 2009 article: A Unified Introduction to Fluid Mechanics of Flying and Swimming at High Reynold
+W1970867095  # 2009 article: Coupled flutter of parallel plates
+W2622256746  # 2009 conference-paper: Precession in a rotating cylinder
+W2049671525  # 2009 article: Dynamics of a fluid inside a precessing cylinder
+W4298134989  # 2009 conference-paper: Battement d'un ou plusieurs drapeaux dans le vent
+W1527847666  # 2009 conference-paper: Dynamique d'un fluide dans un cylindre en précession
+W2605843349  # 2008 conference-paper: Coupled flutter of parallel flags
+W4300921097  # 2008 conference-paper: Flutter instability of a single flag or several parallel flags in airflow
+W2054361475  # 2008 article: Aeroelastic instability of cantilevered flexible plates in uniform flow
+W4301758591  # 2008 conference-paper: Flutter of a single flag or several parallel flags in uniform flow
+W4249619517  # 2008 dataset: 10.1063/1.2963969.1
+W2027229874  # 2008 article: Instability of a fluid inside a precessing cylinder
+W2624576478  # 2008 conference-paper: Three-dimensional stability analysis of a rectangular plate in an axial flow
+W1980643363  # 2008 book-chapter: Stochastic aspects of the force network in a regular granular piling
+W2122416793  # 2008 article: A rotating fluid cylinder subject to weak precession
+W72036818  # 2008 conference-paper: Flying, swimming and fluttering in 3D : Potential flow around a rectangular defo
+W2987539682  # 2008 conference-paper: Flag flutter: potential flow around a rectangular plate
+W186144503  # 2007 conference-paper: Rotating fluid cylinder submitted to a weak precession
+W1485014544  # 2007 book-chapter: Experimental Observation of the Multipolar Instability Inside a Deformed Elastic
+W2309567142  # 2007 conference-paper: Etude de la stabilité d'un fluide dans un cylindre en précession
+W2075030072  # 2007 article: Flutter of a rectangular plate
+W2909083700  # 2007 conference-paper: Instabilité de battement d'un drapeau dans le vent
+W1974716522  # 2006 conference-paper: An Experimental Study of Flag Flutter
+W2074076957  # 2006 conference-paper: Flutter of a Rectangular Cantilevered Plate
+W2621514080  # 2006 conference-paper: An experimental and theoretical study of flag flutter
+W2623005254  # 2006 conference-paper: Flow inside a precessing cylinder
+W4298073189  # 2006 conference-paper: Instabilité de battement d'un drapeau: théorie et expérience
+W2013791223  # 2005 article: Flow-induced vibrations of high mass ratio flexible filaments freely hanging in
+W13933638  # 2005 conference-paper: Flutter instability of flags for different aspect ratios
+W1628356579  # 2005 article: Instabilities inside a precessing cylinder
+W2258176886  # 2005 conference-paper: Battement d'un filament ou d'un drapeau dans le vent
+W2279405966  # 2005 other: Rapport d'étude sur l'instabilité de précession
+W2621202033  # 2005 conference-paper: Flutter instability of filaments and flags
+W2624187281  # 2005 conference-paper: Resonances inside a precessing cylinder
+W2734689890  # 2005 conference-paper: Instabilité de battement d'un drapeau: théorie et expériences
+W2169219839  # 2003 article: Elliptic and triangular instabilities in rotating cylinders
+W1986524799  # 2001 article: Stability of the Rankine vortex in a multipolar strain field
+W2025535304  # 2000 article: Experimental Study of the Multipolar Vortex Instability
+W193956023  # 2000 dissertation: Instabilité multipolaire de tourbillons
+W2019377326  # 1999 article: Short-wavelength instability of a vortex in a multipolar strain field
+W1989060832  # 1999 article: Three-dimensional instability of Burgers and Lamb–Oseen vortices in a strain fie
+W2246230880  # 1998 book-chapter: Stability of Stretched Vortices in a Strain Field
+W2414999288  # 1998 book-chapter: Instability of Non-Axisymmetric Vortex Flows
+W4240564216  # 1997 article: Stochastic Aspects of the Force Network in a Regular Granular Piling
+W3214276348  # 1997 conference-abstract: Three-dimensional stability of stretched vortices in a perpendicular strain fiel
+W2166027524  # 1996 article: Free-surface formulation of mantle convection-II. Implication for subduction-zon

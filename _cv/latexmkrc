@@ -1,0 +1,7 @@
+# latexmk configuration for the CV (run `latexmk` from this directory).
+# 1. Regenerate publications.tex from ../_bibliography/papers.bib.
+system('python3', 'bib2tex.py') == 0
+  or warn "latexmkrc: bib2tex.py failed; using the existing publications.tex\n";
+# 2. Build cv.tex with pdflatex.
+@default_files = ('cv.tex');
+$pdf_mode = 1;
