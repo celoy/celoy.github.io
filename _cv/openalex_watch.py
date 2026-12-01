@@ -43,7 +43,7 @@ AUTO_IGNORE = {
 PARTICLES = {"de", "del", "della", "di", "da", "du", "des", "le", "la", "van", "von", "der", "den", "dos"}
 
 sys.path.insert(0, str(HERE))
-from bib2tex import parse_bib  # noqa: E402  (same parser as the CV)
+from bib2tex import parse_bib  # same parser as the CV
 
 
 def norm(s: str | None) -> str:
@@ -150,7 +150,7 @@ def main(argv: list[str]) -> int:
 
     try:
         works = fetch_works()
-    except Exception as exc:  # network, API change…
+    except Exception as exc:  # noqa: BLE001 - network, API change…
         print(f"ERROR: could not query OpenAlex ({exc}).")
         return 2
 
