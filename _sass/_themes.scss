@@ -209,20 +209,44 @@ html[data-theme-setting="light"] {
   color: var(--global-theme-color);
 }
 
-// Site addition (not in al_folio_core): align the news table on the about page with the
+// Site addition (not in al_folio_core): align the news table (and the short CV) on the about page with the
 // selected-publications rows, i.e. date in the badge column (col-sm-2), text in the title column.
 @media (min-width: 576px) {
-  .news .table {
+  .news .table,
+  .cv-short .table {
     table-layout: fixed; // otherwise spare width is spread over both columns
   }
-  .news .table > :not(caption) > * > * {
+  .news .table > :not(caption) > * > *,
+  .cv-short .table > :not(caption) > * > * {
     padding-left: 0;
   }
-  .news .table th[scope="row"] {
+  .news .table th[scope="row"],
+  .cv-short .table th[scope="row"]:not(.cv-group) {
     // = one sixth of the publication row (row = table + 30px gutter), i.e. (W + 30px) / 6.
     // Pure % because Chrome ignores calc(% + px) on table cells; 17.3% is within 1-2 px for
     // table widths W from 540 to 900 px. border-box, so the text starts where titles start.
     width: 17.3% !important;
     padding-right: 15px;
+  }
+}
+
+// Short CV on the about page: group headings span both columns.
+.cv-short .table th.cv-group {
+  padding-top: 0.75rem;
+  color: var(--global-theme-color);
+  font-weight: 500;
+}
+.cv-short .table th[scope="row"] {
+  font-weight: 400;
+  white-space: nowrap;
+}
+.cv-short .table > :not(caption) > * > * {
+  padding-top: 0.1rem;
+  padding-bottom: 0.1rem;
+}
+@media (min-width: 576px) {
+  // fixed layout takes widths from the first row, which is a colspan heading: set them on <col>
+  .cv-short col.cv-date {
+    width: 17.3%;
   }
 }
